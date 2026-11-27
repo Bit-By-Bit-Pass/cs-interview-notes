@@ -3,11 +3,7 @@
 # 면접을 위한 CS 지식 스터디
 ### CS Interview Notes
 
-> *가장 무서운 순간은 항상 **시작하기 직전**입니다.<br>그 후에는 모든 것이 나아지기만 할 겁니다.* — 스티븐 킹
-
-[![SSAFY 14th GUMI](https://img.shields.io/badge/SSAFY-14%EA%B8%B0%20GUMI-blue?style=flat-square)](https://www.ssafy.com/)
-![Start](https://img.shields.io/badge/Start-2026.06.12-green?style=flat-square)
-![Discord](https://img.shields.io/badge/Discord-22%3A00-5865F2?style=flat-square&logo=discord&logoColor=white)
+> *성공은 **매일 반복한 작은 노력**들의 합이다.* — 로버트 콜리어
 
 </div>
 
@@ -188,23 +184,13 @@ cs-interview-notes
 
 <table>
   <tr>
-    <td align="center">
-      <a href="https://github.com/WooTaek-Oh">
-        <img src="https://avatars.githubusercontent.com/WooTaek-Oh?v=4" width="100px;" alt="WooTaek-Oh_profile"/>
-        <br/>
-        <sub><b>오우택</b></sub>
-        <br/>
-        <sub>Android + AI</sub>
-      </a>
+    <td align="center" width="200px">
+      <h3><a href="https://github.com/WooTaek-Oh">오우택</a></h3>
+      Android + AI
     </td>
-    <td align="center">
-      <a href="https://github.com/Son-juyeong">
-        <img src="https://avatars.githubusercontent.com/Son-juyeong?v=4" width="100px;" alt="Son-juyeong_profile"/>
-        <br/>
-        <sub><b>손주영</b></sub>
-        <br/>
-        <sub>Backend + AI</sub>
-      </a>
+    <td align="center" width="200px">
+      <h3><a href="https://github.com/Son-juyeong">손주영</a></h3>
+      Backend + AI
     </td>
   </tr>
 </table>
