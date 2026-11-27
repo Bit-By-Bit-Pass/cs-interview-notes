@@ -13,9 +13,9 @@
 
 - **시작일** : 2026.11.27(금) ~
 - **장소 · 시간** : 디스코드, 주 6일 (일요일 제외) 22:00
-- **스터디 구성원** : 오우택 (Backend + AI), 손주영 (Backend + AI)
+- **스터디 구성원** : 오우택 (Android + Backend + AI), 손주영 (Backend + AI)
 - **공통 CS** : 데이터베이스, 운영체제, 네트워크, 자료구조
-- **개인 분야** : 오우택: **Backend** / 손주영: **Backend** (AI 관련 CS는 추후 진행)
+- **개인 분야** : 오우택: **Backend** / 손주영: **Backend**
 
 | 요일 | 내용 |
 | --- | --- |
@@ -62,7 +62,7 @@
         <img src="https://avatars.githubusercontent.com/WooTaek-Oh?v=4" width="120px;" alt="WooTaek-Oh_profile"/>
       </a>
       <h3><a href="https://github.com/WooTaek-Oh">오우택</a></h3>
-      Backend + AI
+      Android + Backend + AI
     </td>
     <td align="center" width="200px">
       <a href="https://github.com/Son-juyeong">
